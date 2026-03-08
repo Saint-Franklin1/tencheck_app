@@ -1,0 +1,10 @@
+project_id = "iuledmffqgjjcwjfvxns"
+
+[functions.parse-sms]
+verify_jwt = false
+
+[functions.record-payment]
+verify_jwt = false
+
+[functions.ai-match]
+verify_jwt = false
